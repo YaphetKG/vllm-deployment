@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-set -x
+set -xe
 
 
 export SERVED_MODEL_NAME=${SERVED_MODEL_NAME:-"${MODEL}"}
